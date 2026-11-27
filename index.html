@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f6ef" />
+    <meta name="description" content="A little web project built with Go, TypeScript and Tailwind CSS." />
+    <title>Little Web — A simple start</title>
+  </head>
+  <body>
+    <div class="mx-auto flex min-h-screen max-w-[1440px] flex-col px-6 md:px-12 lg:px-20">
+      <header class="flex h-24 items-center justify-between border-b border-[#dce3d7]">
+        <a href="/" class="flex items-center gap-3 font-bold tracking-tight text-[#173a30]" aria-label="Little Web home">
+          <span class="grid h-9 w-9 place-items-center rounded-xl bg-[#173a30] text-lg text-[#c9f39c]">✳</span>
+          little web<span class="text-[#83a395]">.</span>
+        </a>
+        <span class="rounded-full border border-[#d5e2d1] bg-white/70 px-4 py-2 text-xs font-semibold text-[#537569]">A little project with big possibilities</span>
+      </header>
+
+      <main class="flex flex-1 flex-col justify-center py-14 lg:py-20">
+        <div class="grid items-center gap-14 lg:grid-cols-[1.05fr_.95fr] lg:gap-20">
+          <section class="max-w-2xl">
+            <div class="mb-8 inline-flex items-center gap-2 rounded-full bg-[#e3efdd] px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] text-[#497560]"><span class="h-2 w-2 rounded-full bg-[#70ab6c]"></span> Your starting point</div>
+            <h1 class="text-5xl font-semibold leading-[1.08] tracking-[-0.055em] sm:text-6xl xl:text-7xl">Something good <span class="font-serif italic font-normal text-[#6c9274]">starts here.</span></h1>
+            <p class="mt-7 max-w-lg text-lg leading-8 text-[#647d70]">A simple space to build, experiment, and see your ideas come to life. Powered by Go, with a little help from TypeScript and Tailwind.</p>
+            <div class="mt-9 flex flex-wrap items-center gap-4">
+              <button id="hello-button" type="button" class="cursor-pointer rounded-full bg-[#1b4939] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#2b634e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1b4939]">Say hello <span aria-hidden="true" class="ml-4">↗</span></button>
+              <span id="hello-message" role="status" class="text-sm text-[#648072]">Ready when you are.</span>
+            </div>
+          </section>
+
+          <section aria-label="Project overview" class="relative rounded-[2rem] border border-white bg-[#e7eee1] p-4 shadow-[0_25px_80px_-35px_rgba(38,78,55,.3)] sm:p-7">
+            <div class="rounded-[1.5rem] bg-[#fcfdf8] p-6 sm:p-9">
+              <div class="flex items-center justify-between border-b border-[#e7eee3] pb-6">
+                <div><p class="text-xs font-bold uppercase tracking-[0.16em] text-[#8a9f8e]">Your workspace</p><h2 class="mt-2 text-xl font-semibold tracking-tight">The essentials</h2></div>
+                <span class="grid h-11 w-11 place-items-center rounded-2xl bg-[#e9f4e0] text-xl text-[#568762]">✳</span>
+              </div>
+              <p class="mt-7 text-sm leading-6 text-[#718779]">A few simple ingredients, ready for whatever you make next.</p>
+              <div class="mt-6 space-y-3">
+                <div class="flex items-center gap-4 rounded-2xl border border-[#edf1e8] p-4"><span class="grid h-11 w-11 place-items-center rounded-xl bg-[#dff2e4] text-sm font-bold text-[#35765a]">Go</span><div class="flex-1"><p class="text-sm font-semibold">Go server</p><p class="mt-1 text-xs text-[#8a9c8e]">A small and speedy backend</p></div><span class="text-[#8aa995]">↗</span></div>
+                <div class="flex items-center gap-4 rounded-2xl border border-[#edf1e8] p-4"><span class="grid h-11 w-11 place-items-center rounded-xl bg-[#e2ecf7] text-sm font-bold text-[#527ba0]">TS</span><div class="flex-1"><p class="text-sm font-semibold">TypeScript</p><p class="mt-1 text-xs text-[#8a9c8e]">A little bit of interaction</p></div><span class="text-[#8aa995]">↗</span></div>
+                <div class="flex items-center gap-4 rounded-2xl border border-[#edf1e8] p-4"><span class="grid h-11 w-11 place-items-center rounded-xl bg-[#f2eddf] text-sm font-bold text-[#a18a55]">✦</span><div class="flex-1"><p class="text-sm font-semibold">Tailwind CSS</p><p class="mt-1 text-xs text-[#8a9c8e]">The finishing touches</p></div><span class="text-[#8aa995]">↗</span></div>
+              </div>
+              <div class="mt-7 flex items-center gap-2 text-xs font-medium text-[#789181]"><span class="h-2 w-2 rounded-full bg-[#85bc78]"></span> Made to be built on</div>
+            </div>
+          </section>
+        </div>
+      </main>
+      <footer class="flex flex-wrap items-center justify-between gap-3 border-t border-[#dce3d7] py-7 text-xs text-[#89a091]"><span>Made with curiosity & a little code.</span><span>GO + TYPESCRIPT + TAILWIND</span></footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

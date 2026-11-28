@@ -1,0 +1,10 @@
+import type { Story } from '../types'
+
+const stories: Story[] = [
+ { id: 'tenochtitlan', year: 1325, eventText: 'Fundación tradicional de Tenochtitlán.', headline: 'La fundación de Tenochtitlán', summary: 'La línea del tiempo sitúa su fundación tradicional en 1325.', placeIds: ['tenochtitlan'] },
+ { id:'aztec-alliance', year:1428, eventText:'Formación del Imperio azteca.', headline:'La Triple Alianza', summary:'Tenochtitlán, Texcoco y Tlacopan formaron una alianza que extendió su influencia por gran parte del centro de México.', placeIds:['tenochtitlan'] },
+ { id:'inca-expansion', year:1438, eventText:'Gran expansión del Imperio inca.', headline:'La expansión inca', summary:'El Estado inca se expandió por los Andes y conectó pueblos diversos mediante una extensa red de caminos. La zona coloreada es una aproximación de 1440.', placeIds:[], sources:[{title:'Museo Nacional del Indígena Americano: el camino inca',url:'https://americanindian.si.edu/inkaroad/'}] },
+ { id:'norse-1021', year:1021, eventText:'Presencia nórdica en L’Anse aux Meadows.', headline:'Viajeros nórdicos en Terranova', summary:'Un estudio de madera trabajada fecha la presencia europea en L’Anse aux Meadows en el año 1021. Los pueblos indígenas ya habitaban América desde hacía milenios.', placeIds:['lanse'], sources:[{title:'Nature: presencia europea en 1021',url:'https://www.nature.com/articles/s41586-021-03972-8'}] },
+ { id:'polynesia-1200', year:1200, eventText:'Contacto entre poblaciones polinesias y americanas.', headline:'Un encuentro a través del Pacífico', summary:'Un estudio genético estima contacto entre personas de Polinesia y de ascendencia indígena americana alrededor de 1200. El lugar exacto y el sentido de los viajes no están determinados.', detail:'El marcador es una referencia general a Polinesia oriental; no indica el sitio comprobado del encuentro.', placeIds:['polynesia-region'], sources:[{title:'Nature: contacto antes del poblamiento de Rapa Nui',url:'https://www.nature.com/articles/s41586-020-2487-2'}] },
+]
+export default stories
